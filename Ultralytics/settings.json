@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "/home/mukundan/datasets",
+  "weights_dir": "/home/mukundan/BinIt/weights",
+  "runs_dir": "/home/mukundan/BinIt/runs",
+  "uuid": "ea20ccf7cd25f9a4b04e95dc186cedb6ea969b58b8cbc1c7b0fd6458b40ca10a",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

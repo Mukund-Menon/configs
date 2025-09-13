@@ -1,0 +1,11 @@
+[Default Applications]
+image/png=firefox.desktop
+application/zip=firefox.desktop
+application/msword=firefox.desktop
+application/x-zerosize=discord.desktop
+
+[Added Associations]
+image/png=firefox.desktop;
+application/zip=firefox.desktop;
+application/msword=firefox.desktop;
+application/x-zerosize=discord.desktop;
